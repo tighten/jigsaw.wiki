@@ -1,0 +1,1 @@
+For documentation, visit http://jigsaw.tighten.co/docs/installation/
